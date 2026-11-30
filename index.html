@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gogulapati Sreeprada — Designer • Researcher • Educator | PMRF Scholar & Faculty Portfolio</title>
+  
+  <meta name="description" content="Faculty & Research Portfolio of Gogulapati Sreeprada — PMRF Scholar at IIT Hyderabad. Research Avenue: Interior Architecture, Computational Craft, Daylighting, Geriatric Ergonomics, and Turnkey Interiors.">
+
+  <!-- Typography Preloading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:wght@500;700;800;900&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-main: #fcfbf9;
+      --bg-surface: #ffffff;
+      --bg-muted: #f4f0ea;
+      --text-dark: #141312;
+      --text-muted: #5c5752;
+      --border-color: #e2dad0;
+      
+      --accent-terracotta: #8c533e;
+      --accent-terracotta-dark: #6e3d2c;
+      --accent-navy: #162a45;
+      --accent-green: #5b664d;
+      
+      --font-heading: 'Cabinet Grotesk', -apple-system, sans-serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      
+      --transition-smooth: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      --shadow-subtle: 0 4px 24px rgba(20, 19, 18, 0.04);
+      --shadow-hover: 0 16px 36px rgba(140, 83, 62, 0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background-color: var(--bg-main); color: var(--text-dark); }
+    body { font-family: var(--font-body); line-height: 1.65; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+
+    /* Accessibility Skip Link */
+    .skip-link {
+      position: absolute; top: -40px; left: 1rem; background: var(--text-dark); color: #fff;
+      padding: 0.5rem 1rem; z-index: 4000; transition: top 0.2s; font-family: var(--font-mono); font-size: 0.85rem;
+    }
+    .skip-link:focus { top: 1rem; }
+
+    .progress-bar {
+      position: fixed; top: 0; left: 0; height: 3px; background: var(--accent-terracotta);
+      width: 0%; z-index: 2000; transition: width 0.1s linear;
+    }
+
+    .container { max-width: 1320px; margin: 0 auto; padding: 0 2rem; }
+
+    /* Floating Navigation Header */
+    .header {
+      position: fixed; top: 1.25rem; left: 50%; transform: translateX(-50%);
+      width: calc(100% - 4rem); max-width: 1240px; z-index: 1000;
+      background: rgba(252, 251, 249, 0.94); backdrop-filter: blur(16px);
+      border: 1px solid var(--border-color); border-radius: 100px;
+      padding: 0.5rem 1.75rem; box-shadow: var(--shadow-subtle);
+      display: flex; align-items: center; justify-content: space-between;
+    }
+
+    .brand-logo-container { display: flex; align-items: center; gap: 0.85rem; text-decoration: none; color: var(--text-dark); }
+    .brand-logo-img { width: 38px; height: 38px; object-fit: contain; }
+    .brand-name { font-family: var(--font-heading); font-weight: 800; font-size: 1.05rem; line-height: 1.1; }
+    .brand-sub { font-family: var(--font-mono); font-size: 0.68rem; color: var(--accent-terracotta); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600; display: block; }
+
+    .nav-links { display: flex; gap: 1.25rem; list-style: none; align-items: center; }
+    .nav-links a {
+      text-decoration: none; color: var(--text-muted); font-weight: 600; font-size: 0.8rem;
+      text-transform: uppercase; letter-spacing: 0.06em; transition: var(--transition-smooth);
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--accent-terracotta); }
+
+    /* Mobile Hamburger Menu */
+    .hamburger { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--text-dark); }
+    .mobile-menu { display: none; position: fixed; inset: 0; background: var(--bg-surface); z-index: 2500; padding: 6rem 2rem 2rem; flex-direction: column; gap: 1.5rem; }
+    .mobile-menu.active { display: flex; }
+    .mobile-menu a { font-family: var(--font-heading); font-size: 1.8rem; font-weight: 800; color: var(--text-dark); text-decoration: none; }
+
+    /* Buttons */
+    .btn-primary {
+      background: var(--accent-terracotta); color: #fff; padding: 0.75rem 1.5rem;
+      border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.88rem;
+      display: inline-flex; align-items: center; gap: 0.5rem; transition: var(--transition-smooth); border: none; cursor: pointer;
+    }
+    .btn-primary:hover { background: var(--accent-terracotta-dark); transform: translateY(-2px); box-shadow: 0 8px 16px rgba(140,83,62,0.2); }
+
+    .btn-secondary {
+      background: var(--bg-surface); color: var(--text-dark); border: 1px solid var(--border-color);
+      padding: 0.75rem 1.5rem; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.88rem;
+      display: inline-flex; align-items: center; gap: 0.5rem; transition: var(--transition-smooth); cursor: pointer;
+    }
+    .btn-secondary:hover { border-color: var(--accent-terracotta); color: var(--accent-terracotta); }
+
+    /* Floating Mobile CV Button */
+    .floating-cv-mobile {
+      position: fixed; bottom: 1rem; left: 1rem; right: 1rem; z-index: 999;
+      background: var(--accent-navy); color: #fff; text-align: center; padding: 0.85rem;
+      border-radius: 100px; font-weight: 700; text-decoration: none; font-size: 0.9rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3); display: none;
+    }
+
+    /* Layout Sections */
+    .section { padding: 5.5rem 0; scroll-margin-top: 80px; }
+    .section-border { border-top: 1px solid var(--border-color); }
+    .section-tag { font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--accent-terracotta); font-weight: 600; margin-bottom: 0.5rem; display: block; }
+    .section-title { font-family: var(--font-heading); font-size: 2.5rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 0.75rem; line-height: 1.15; }
+    .section-desc { font-size: 1.05rem; color: var(--text-muted); max-width: 780px; margin-bottom: 2.5rem; }
+
+    /* Hero Section */
+    .hero { min-height: 85vh; padding-top: 8.5rem; padding-bottom: 3.5rem; display: flex; align-items: center; }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 3.5rem; align-items: center; }
+    .hero-eyebrow { font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; color: var(--accent-navy); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
+    .hero-title { font-family: var(--font-heading); font-size: clamp(2.5rem, 4.5vw, 3.8rem); line-height: 1.08; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 1rem; }
+    .hero-title span { color: var(--accent-terracotta); }
+    .hero-badges { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    .badge-chip { background: var(--bg-muted); color: var(--text-dark); border: 1px solid var(--border-color); font-family: var(--font-mono); font-size: 0.78rem; font-weight: 600; padding: 0.35rem 0.85rem; border-radius: 100px; }
+    .badge-chip.highlight { background: rgba(140,83,62,0.1); color: var(--accent-terracotta); border-color: rgba(140,83,62,0.25); }
+
+    .hero-metrics-card { background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: 20px; padding: 2rem; box-shadow: var(--shadow-subtle); }
+    .metric-item { padding-bottom: 1rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border-color); }
+    .metric-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    .metric-val { font-family: var(--font-heading); font-size: 2.2rem; font-weight: 800; color: var(--accent-terracotta); line-height: 1; }
+    .metric-lbl { font-size: 0.82rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); margin-top: 0.25rem; }
+
+    /* Interactive Network SVG Map with Rectangular White Boxes */
+    .network-stage { background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: 20px; padding: 2rem; box-shadow: var(--shadow-subtle); margin-bottom: 2.5rem; }
+    .interactive-network-svg { width: 100%; height: auto; max-height: 420px; }
+    .link-line { stroke: var(--text-dark); stroke-width: 2; stroke-dasharray: 4 4; }
+    .node-group { cursor: pointer; outline: none; }
+    .node-box { fill: #ffffff; stroke: #141312; stroke-width: 2px; transition: var(--transition-smooth); }
+    .node-box.core-node { fill: #ffffff; stroke: #141312; stroke-width: 3px; }
+    .node-label { font-family: var(--font-mono); font-size: 0.72rem; fill: #141312; font-weight: 700; pointer-events: none; }
+    .node-label.core-label { fill: #141312; font-family: var(--font-heading); font-size: 0.85rem; font-weight: 900; }
+    .node-group:hover .node-box { fill: var(--bg-muted); transform: scale(1.03); transform-origin: center; }
+
+    /* Recruiter Interactive Timeline */
+    .timeline-container { display: flex; gap: 1rem; overflow-x: auto; padding-bottom: 1.5rem; scrollbar-width: thin; }
+    .timeline-card { min-width: 220px; background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: 14px; padding: 1.25rem; position: relative; flex-shrink: 0; }
+    .timeline-year { font-family: var(--font-mono); font-weight: 800; font-size: 1.1rem; color: var(--accent-terracotta); margin-bottom: 0.25rem; }
+    .timeline-title { font-family: var(--font-heading); font-weight: 700; font-size: 1rem; line-height: 1.2; margin-bottom: 0.35rem; }
+    .timeline-sub { font-size: 0.82rem; color: var(--text-muted); }
+
+    /* Filter Buttons */
+    .filter-bar { display: flex; gap: 0.65rem; margin-bottom: 2rem; flex-wrap: wrap; }
+    .filter-btn { font-family: var(--font-mono); font-size: 0.78rem; padding: 0.45rem 1.15rem; border-radius: 100px; border: 1px solid var(--border-color); background: var(--bg-surface); color: var(--text-muted); cursor: pointer; transition: var(--transition-smooth); font-weight: 500; }
+    .filter-btn.active, .filter-btn:hover { background: var(--accent-terracotta); color: #fff; border-color: var(--accent-terracotta); }
+
+    /* In-Page Expanded Project Cards (No Accordion Click Requirement) */
+    .project-card-detail { background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: 16px; margin-bottom: 2.5rem; overflow: hidden; padding: 2rem; transition: var(--transition-smooth); }
+    .project-card-detail:hover { border-color: var(--accent-terracotta); box-shadow: var(--shadow-hover); }
+    .project-header-text h3 { font-family: var(--font-heading); font-size: 1.6rem; font-weight: 800; margin-bottom: 0.25rem; }
+    .project-header-text p { font-size: 0.95rem; color: var(--text-muted); }
+
+    .project-expanded-body { padding-top: 1.5rem; margin-top: 1rem; border-top: 1px solid var(--border-color); }
+    .project-grid-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .detail-block h4 { font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-terracotta); font-weight: 700; margin-bottom: 0.5rem; }
+    .detail-block p, .detail-block ul { font-size: 0.92rem; color: var(--text-dark); }
+    .detail-block ul { padding-left: 1.2rem; }
+
+    /* Project Video */
+    .project-video { margin-top: 1.75rem; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color); background: #000; }
+    .project-video video { display: block; width: 100%; height: auto; max-height: 560px; }
+    .project-video-caption { font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted); margin-top: 0.6rem; }
+
+    /* Flipbook Callout Box */
+    .flipbook-cta {
+      margin-top: 1.75rem;
+      padding: 1.25rem 1.75rem;
+      background: var(--bg-muted);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1px solid var(--border-color);
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* Publications List */
+    .pub-category-block { margin-bottom: 3rem; }
+    .pub-category-title { font-family: var(--font-heading); font-size: 1.35rem; font-weight: 800; color: var(--accent-navy); border-bottom: 2px solid var(--border-color); padding-bottom: 0.5rem; margin-bottom: 1.25rem; }
+    .pub-item { padding: 1rem 0; border-bottom: 1px solid var(--border-color); display: grid; grid-template-columns: 70px 1fr 140px; gap: 1.5rem; align-items: center; }
+    .pub-year { font-family: var(--font-mono); font-weight: 700; color: var(--accent-terracotta); }
+    .pub-text h5 { font-family: var(--font-heading); font-size: 1.05rem; font-weight: 700; margin-bottom: 0.2rem; }
+    .pub-text p { font-size: 0.88rem; color: var(--text-muted); }
+    .pub-badge { font-family: var(--font-mono); font-size: 0.72rem; padding: 0.3rem 0.65rem; border-radius: 4px; background: var(--bg-muted); color: var(--text-muted); text-align: center; font-weight: 600; }
+    .pub-badge.granted { background: rgba(140, 83, 62, 0.12); color: var(--accent-terracotta); }
+
+    /* Footer */
+    .footer { background: var(--text-dark); color: #fff; padding: 5rem 0 2.5rem; margin-top: 5rem; }
+    .footer a { color: #a39e93; text-decoration: none; transition: var(--transition-smooth); }
+    .footer a:hover { color: #fff; }
+    .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2.5rem; margin-bottom: 3.5rem; }
+
+    @media (max-width: 900px) {
+      .hero-grid, .pub-item, .project-grid-2col { grid-template-columns: 1fr; gap: 1rem; }
+      .nav-links { display: none; }
+      .hamburger { display: block; }
+      .floating-cv-mobile { display: block; }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Header Navigation -->
+  <header class="header">
+    <a href="#home" class="brand-logo-container">
+      <img src="assets/Colour_2.png" alt="GS Monogram Brand Mark" class="brand-logo-img">
+      <div>
+        <span class="brand-name">Gogulapati Sreeprada</span>
+        <span class="brand-sub">PMRF Fellow • IIT Hyderabad</span>
+      </div>
+    </a>
+
+    <nav aria-label="Main Navigation">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#research">Research Interests</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#publications">Scholarship &amp; IP</a></li>
+      </ul>
+    </nav>
+
+    <div style="display: flex; gap: 0.5rem; align-items: center;">
+      <a href="assets/CV.pdf" target="_blank" class="btn-primary" style="padding: 0.5rem 1.15rem; font-size: 0.8rem;">CV ↓</a>
+      <button class="hamburger" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-out Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button style="align-self: flex-end; background: none; border: none; font-size: 2rem;" onclick="toggleMobileMenu()">&times;</button>
+    <a href="#about" onclick="toggleMobileMenu()">About</a>
+    <a href="#timeline" onclick="toggleMobileMenu()">Timeline</a>
+    <a href="#research" onclick="toggleMobileMenu()">Research Interests</a>
+    <a href="#portfolio" onclick="toggleMobileMenu()">Portfolio</a>
+    <a href="#teaching" onclick="toggleMobileMenu()">Teaching Profile</a>
+    <a href="#publications" onclick="toggleMobileMenu()">Publications &amp; IP</a>
+    <a href="assets/CV.pdf" target="_blank" style="color: var(--accent-terracotta);">Download CV ↓</a>
+  </div>
+
+  <a href="assets/CV.pdf" target="_blank" class="floating-cv-mobile">📄 Download CV</a>
+
+  <main id="main-content">
+
+    <!-- HERO SECTION -->
+    <section id="home" class="container hero">
+      <div class="hero-grid">
+        <div>
+          <p class="hero-eyebrow">Designer • Researcher • Educator</p>
+          <h1 class="hero-title">Gogulapati <span>Sreeprada</span></h1>
+          
+          <div class="hero-badges">
+            <span class="badge-chip highlight">PMRF Doctoral Fellow</span>
+            <span class="badge-chip highlight">IIT Hyderabad (9.75 CGPA)</span>
+            <span class="badge-chip">Interior Architecture</span>
+            <span class="badge-chip">Computational Design</span>
+            <span class="badge-chip">Design Education</span>
+            <span class="badge-chip">Sustainable Architecture</span>
+          </div>
+
+          <p style="font-size: 1.05rem; color: var(--text-muted); margin-bottom: 2rem; max-width: 680px;">
+            Synthesizing traditional craft wisdom with computational parametric tools, daylight physics, geriatric ergonomics, and turnkey interior space execution.
+          </p>
+
+          <div style="display: flex; gap: 0.85rem; flex-wrap: wrap;">
+            <a href="assets/CV.pdf" target="_blank" class="btn-primary">Download CV ↓</a>
+            <a href="#portfolio" class="btn-secondary">Explore Research Portfolio →</a>
+          </div>
+        </div>
+
+        <div class="hero-metrics-card">
+          <div class="metric-item">
+            <div class="metric-val">9.75</div>
+            <div class="metric-lbl">PhD CGPA • IIT Hyderabad</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-val">8+ Assets</div>
+            <div class="metric-lbl">Granted Utility Patents &amp; Design Registrations</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-val">10+ Years</div>
+            <div class="metric-lbl">In Design Research</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECRUITER TIMELINE SECTION -->
+    <section id="timeline" class="container section section-border">
+      <span class="section-tag">Academic &amp; Professional Trajectory</span>
+      <h2 class="section-title">Chronological Career Milestones</h2>
+      <p class="section-desc">A timeline tracing academic foundations, teaching appointments, PhD research, and intellectual property grants.</p>
+
+      <div class="timeline-container">
+        <div class="timeline-card">
+          <div class="timeline-year">2012 – 2016</div>
+          <div class="timeline-title">B.Des (Interior Design)</div>
+          <div class="timeline-sub">SPA - JNAFAU, Hyderabad<br>Best Performer Award</div>
+        </div>
+
+        <div class="timeline-card">
+          <div class="timeline-year">2016 – 2018</div>
+          <div class="timeline-title">M.Des (Interior Architecture)</div>
+          <div class="timeline-sub">CEPT University<br>Building Energy Specialization</div>
+        </div>
+
+        <div class="timeline-card">
+          <div class="timeline-year">2018 – 2019</div>
+          <div class="timeline-title">Assistant Professor</div>
+          <div class="timeline-sub">Amity University Gwalior<br>Department of Design</div>
+        </div>
+
+        <div class="timeline-card">
+          <div class="timeline-year">2019 – 2020</div>
+          <div class="timeline-title">Guest Professor</div>
+          <div class="timeline-sub">Maharani Cluster Univ &amp; VHD Institute<br>Managed 21+ Weekly Hours</div>
+        </div>
+
+        <div class="timeline-card">
+          <div class="timeline-year">2020 – Pres.</div>
+          <div class="timeline-title">PMRF PhD Scholar</div>
+          <div class="timeline-sub">IIT Hyderabad (9.75 CGPA)<br>Greenko Sustainability School</div>
+        </div>
+
+        <div class="timeline-card">
+          <div class="timeline-year">2026</div>
+          <div class="timeline-title">Patent &amp; IP Grants</div>
+          <div class="timeline-sub">Indian Utility Patent No. 590898<br>Design Reg. Nos. 460740 &amp; 464517</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE NODE MAP WITH RECTANGULAR BOXES: RESEARCH INTERESTS -->
+    <section id="research" class="container section section-border">
+      <span class="section-tag">01 / Theoretical Nexus</span>
+      <h2 class="section-title">RESEARCH INTERESTS</h2>
+      <p class="section-desc">Interactive network graph linking core research domains directly to craft revitalization, daylight physics, parametric furniture, geriatric ergonomics, and registered IP assets. Click any box to navigate directly to portfolio items.</p>
+
+      <div class="network-stage">
+        <svg class="interactive-network-svg" viewBox="0 0 800 400" aria-label="Research Interests Network Graph">
+          <g>
+            <line x1="400" y1="200" x2="220" y2="100" class="link-line" />
+            <line x1="400" y1="200" x2="580" y2="100" class="link-line" />
+            <line x1="400" y1="200" x2="220" y2="300" class="link-line" />
+            <line x1="400" y1="200" x2="580" y2="300" class="link-line" />
+            <line x1="400" y1="200" x2="400" y2="60" class="link-line" />
+          </g>
+
+          <!-- Core Node: White Box, Black Outline, Black Text -->
+          <g class="node-group" onclick="filterPortfolio('all'); location.href='#portfolio';" tabIndex="0" role="button" aria-label="Research Interests Core Node">
+            <rect x="290" y="170" width="220" height="60" rx="8" class="node-box core-node" />
+            <text x="400" y="205" text-anchor="middle" class="node-label core-label">RESEARCH INTERESTS</text>
+          </g>
+
+          <!-- Outer Boxes -->
+          <g class="node-group" onclick="filterPortfolio('craft'); location.href='#portfolio';" tabIndex="0" role="button" aria-label="Craft Revitalisation Node">
+            <rect x="130" y="75" width="180" height="50" rx="6" class="node-box" />
+            <text x="220" y="105" text-anchor="middle" class="node-label">01. Craft Revitalisation</text>
+          </g>
+
+          <g class="node-group" onclick="filterPortfolio('lighting'); location.href='#portfolio';" tabIndex="0" role="button" aria-label="Daylight Physics Node">
+            <rect x="490" y="75" width="180" height="50" rx="6" class="node-box" />
+            <text x="580" y="105" text-anchor="middle" class="node-label">06. Daylight Physics</text>
+          </g>
+
+          <g class="node-group" onclick="filterPortfolio('furniture'); location.href='#portfolio';" tabIndex="0" role="button" aria-label="Furniture & Care Node">
+            <rect x="130" y="275" width="180" height="50" rx="6" class="node-box" />
+            <text x="220" y="305" text-anchor="middle" class="node-label">04/05. Furniture &amp; Care</text>
+          </g>
+
+          <g class="node-group" onclick="filterPortfolio('heritage'); location.href='#portfolio';" tabIndex="0" role="button" aria-label="Heritage & GIS Node">
+            <rect x="490" y="275" width="180" height="50" rx="6" class="node-box" />
+            <text x="580" y="305" text-anchor="middle" class="node-label">02/08. Heritage &amp; GIS</text>
+          </g>
+
+          <g class="node-group" onclick="filterPortfolio('product'); location.href='#portfolio';" tabIndex="0" role="button" aria-label="Industrial IP Node">
+            <rect x="310" y="35" width="180" height="50" rx="6" class="node-box" />
+            <text x="400" y="65" text-anchor="middle" class="node-label">03. Industrial IP</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="framework-grid">
+        <div class="framework-card">
+          <span class="framework-code">FRAMEWORK 01</span>
+          <h3>Elastic Vernacular</h3>
+          <p style="font-size: 0.9rem; color: var(--text-muted);">Treats traditional building knowledge as dynamic parameters capable of absorbing modern algorithms and energy constraints.</p>
+        </div>
+
+        <div class="framework-card">
+          <span class="framework-code">FRAMEWORK 02</span>
+          <h3>Fabricational Third Space</h3>
+          <p style="font-size: 0.9rem; color: var(--text-muted);">Hybrid synthesis of artisan hand-carving techniques with digital fabrication (3-axis CNC, flexure casting).</p>
+        </div>
+
+        <div class="framework-card">
+          <span class="framework-code">METHODOLOGY</span>
+          <h3>IMMA-DBR Framework</h3>
+          <p style="font-size: 0.9rem; color: var(--text-muted);">Integrated Mixed-Methods Autoethnography in Design-Based Research, combining field logs with material prototyping.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION: FULLY EXPANDED WITHOUT EXTRA CLICKS -->
+    <section id="portfolio" class="container section section-border">
+      <span class="section-tag">Categorized Practice &amp; Case Studies</span>
+      <h2 class="section-title">Portfolio &amp; Selected Works</h2>
+      <p class="section-desc">Brief overview of design research case studies, methods, granted patents, publications, and interactive flipbooks.</p>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterPortfolio('all')">All Pillars</button>
+        <button class="filter-btn" onclick="filterPortfolio('craft')">01. Craft</button>
+        <button class="filter-btn" onclick="filterPortfolio('heritage')">02. Heritage</button>
+        <button class="filter-btn" onclick="filterPortfolio('product')">03. Industrial</button>
+        <button class="filter-btn" onclick="filterPortfolio('furniture')">04. Furniture</button>
+        <button class="filter-btn" onclick="filterPortfolio('ergonomics')">05. Ergonomics</button>
+        <button class="filter-btn" onclick="filterPortfolio('lighting')">06. Daylight</button>
+        <button class="filter-btn" onclick="filterPortfolio('psycho')">07. Psychophysics</button>
+        <button class="filter-btn" onclick="filterPortfolio('gis')">08. GIS</button>
+        <button class="filter-btn" onclick="filterPortfolio('turnkey')">09. Turnkey</button>
+        <button class="filter-btn" onclick="filterPortfolio('narrative')">10. Narrative</button>
+        <button class="filter-btn" onclick="filterPortfolio('models')">11. Models</button>
+      </div>
+
+      <div id="projectContainer">
+
+        <!-- ITEM 01: CRAFT -->
+        <article class="project-card-detail" data-category="craft">
+          <div class="project-header-text">
+            <h3>01. Craft Revitalisation &amp; Technological Integration</h3>
+            <p>Kondapalli Wood Substitution &amp; Nakashi 3-Axis CNC Machine Studies</p>
+          </div>
+          <div class="project-expanded-body">
+            <div class="project-grid-2col">
+              <div class="detail-block">
+                <h4>Problem Statement &amp; Method</h4>
+                <p>Addressing depletion of local <em>tella puniki</em> softwood in Kondapalli through 10+ year practice-based ethnographic fieldwork, logging tool wear forces, testing alternative species, and re-milling sawdust into structural <em>makku</em> paste.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Outputs &amp; Publications</h4>
+                <p>Formulated sustainable timber substitution models. Documented hybrid workflows balancing automated roughing with artisan hand-carving undercuts (Elsevier <em>SSHO</em>, 2026 / Ref: SSHO-D-25-08363).</p>
+              </div>
+            </div>
+            <div class="flipbook-cta">
+              <div>
+                <h4 style="font-family: var(--font-heading); font-size: 1.05rem;">Craft Revitalisation Publication</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">View the high-resolution interactive digital flipbook.</p>
+              </div>
+              <a href="flipbooks/craft/craft.html" target="_blank" class="btn-primary">Open Interactive Flipbook ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ITEM 02: HERITAGE -->
+        <article class="project-card-detail" data-category="heritage">
+          <div class="project-header-text">
+            <h3>02. Built Heritage, Conservation &amp; Adaptive Reuse</h3>
+            <p>Kath-Khuni Timber Mechanics, Chowmahalla Palace Reuse &amp; Gadi Fortress Proposals[cite: 1]</p>
+          </div>
+          <div class="project-expanded-body">
+            <div class="project-grid-2col">
+              <div class="detail-block">
+                <h4>Problem Statement &amp; Method</h4>
+                <p>Evaluating seismic-resistant vernacular Kath-Khuni structures in Himachal Pradesh via structural joinery documentation, non-destructive evaluations, and space retrofitting blueprints for Chowmahalla Palace[cite: 1].</p>
+              </div>
+              <div class="detail-block">
+                <h4>Outputs &amp; Impact</h4>
+                <p>Formulated ready-to-use Gadi conservation framework and seismic dissipation models for dry timber-and-stone masonry.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ITEM 03: INDUSTRIAL -->
+        <article class="project-card-detail" data-category="product">
+          <div class="project-header-text">
+            <h3>03. Industrial Products &amp; Patent Engineering</h3>
+            <p>Samay Wall Clocks, Safe Slice Shield, Stepdock &amp; Interlocking Puzzle Toy</p>
+          </div>
+          <div class="project-expanded-body">
+            <div class="project-grid-2col">
+              <div class="detail-block">
+                <h4>Problem Statement &amp; Method</h4>
+                <p>Addressing culinary pinch points/hazards for arthritic hands using mandrel-bent 316L stainless steel prototyping, polymer casting with Qi wireless coils for Stepdock, and decoupled floating numerals for Samay Clocks.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Granted IP &amp; Patents</h4>
+                <ul>
+                  <li><strong>Indian Patent No. 590898:</strong> Tool-Free 3D Interlocking Structures (Granted 2026).</li>
+                  <li><strong>Design Reg No. 464517-001:</strong> Educational Somatosensory Puzzle (Granted 2026).</li>
+                </ul>
+              </div>
+            </div>
+            <div class="flipbook-cta">
+              <div>
+                <h4 style="font-family: var(--font-heading); font-size: 1.05rem;">Product &amp; Patent Publication</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">View the high-resolution interactive digital flipbook.</p>
+              </div>
+              <a href="flipbooks/product/product.html" target="_blank" class="btn-primary">Open Interactive Flipbook ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ITEM 04: FURNITURE -->
+        <article class="project-card-detail" data-category="furniture">
+          <div class="project-header-text">
+            <h3>04. Parametric &amp; Classical Furniture Design</h3>
+            <p>The Alphabet Collection (Delta, Lambda, Beta), Greek X-Chair &amp; Wenge Reception Desk[cite: 1]</p>
+          </div>
+          <div class="project-expanded-body">
+            <div class="project-grid-2col">
+              <div class="detail-block">
+                <h4>Problem Statement &amp; Method</h4>
+                <p>Translating mathematical typography and classical joinery into multi-axis manufactured furniture using Grasshopper slicing, multi-axis CNC carving, and lost-wax bronze casting.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Realized Execution</h4>
+                <p>Built 120° arc wenge reception desk featuring 10 mm toughened glass top and integrated blue LED cove lighting for a commercial showroom[cite: 1].</p>
+              </div>
+            </div>
+            <div class="flipbook-cta">
+              <div>
+                <h4 style="font-family: var(--font-heading); font-size: 1.05rem;">Furniture Design Publication</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">View the high-resolution interactive digital flipbook.</p>
+              </div>
+              <a href="flipbooks/furniture/furniture.html" target="_blank" class="btn-primary">Open Interactive Flipbook ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ITEM 05: ERGONOMICS -->
+        <article class="project-card-detail" data-category="ergonomics">
+          <div class="project-header-text">
+            <h3>05. Ergonomics, Geriatric Care &amp; Universal Design</h3>
+            <p>Geriatric Bed System &amp; Qualitative Bathing Disability Fieldwork</p>
+          </div>
+          <div class="project-expanded-body">
+            <div class="project-grid-2col">
+              <div class="detail-block">
+                <h4>Problem Statement &amp; Method</h4>
+                <p>Reducing domestic fall risks and reach constraints for senior citizens through qualitative field interviews across elder-care facilities and motorized height-adjustment prototyping (450–700 mm).</p>
+              </div>
+              <div class="detail-block">
+                <h4>Outputs &amp; Publications</h4>
+                <p>Prototyped geriatric bed frame with flip-down headboard desk and pressure-relief mattress cartridges (HWWE International Conference, 2019).</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ITEM 06: DAYLIGHT -->
+        <article class="project-card-detail" data-category="lighting">
+          <div class="project-header-text">
+            <h3>06. Daylight &amp; Building Energy Performance Simulations</h3>
+            <p>Humayun's Tomb Glare Studies, Parametric Jaali Screens &amp; Workstation Lighting</p>
+          </div>
+          <div class="project-expanded-body">
+            <div class="project-grid-2col">
+              <div class="detail-block">
+                <h4>Problem Statement &amp; Method</h4>
+                <p>Optimizing visual comfort probability and glare control via parametric screening using DSLR High-Dynamic-Range (HDR) luminance photography and Radiance/Evalglare physics simulations.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Metrics &amp; Insights</h4>
+                <p>Calculated Daylight Glare Index (DGI = 14) at Humayun's Tomb and established regression equations linking aperture depth to workstation illuminance.</p>
+              </div>
+            </div>
+            <div class="flipbook-cta">
+              <div>
+                <h4 style="font-family: var(--font-heading); font-size: 1.05rem;">Daylight Physics Publication</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">View the high-resolution interactive digital flipbook.</p>
+              </div>
+              <a href="flipbooks/lighting/lighting.html" target="_blank" class="btn-primary">Open Interactive Flipbook ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ITEM 07: PSYCHOPHYSICS -->
+        <article class="project-card-detail" data-category="psycho">
+          <div class="project-header-text">
+            <h3>07. Psychophysics, Design Methodologies &amp; Curation</h3>
+            <p>Perceptual Differentiation (Springer), Spatial Patterned Products (TUM) &amp; AJA Exhibition</p>
+          </div>
+          <div class="project-expanded-body">
+            <div class="project-grid-2col">
+              <div class="detail-block">
+                <h4>Problem Statement &amp; Method</h4>
+                <p>Understanding how human observers perceptually categorize vernacular vs contemporary forms via diagrammatic psychophysical experiments and positionality frameworks.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Publications &amp; Curation</h4>
+                <p>Published in Springer Nature (ISBN: 978-981-96-5495-6) and TUM School of Engineering (mediatum/1725721); curated AJA Exhibition in Munich.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ITEM 08: GIS -->
+        <article class="project-card-detail" data-category="gis">
+          <div class="project-header-text">
+            <h3>08. GIS Spatial Analytics &amp; Real Estate Land Dynamics</h3>
+            <p>Ahmedabad Land Price Regression &amp; Himachal Pradesh Regional Risk Mapping</p>
+          </div>
+          <div class="project-expanded-body">
+            <div class="project-grid-2col">
+              <div class="detail-block">
+                <h4>Problem Statement &amp; Method</h4>
+                <p>Evaluating urban land value escalation along transit corridors using QGIS spatial regression aggregating Jantri rates, transit buffers (BRTS/MRT), census data, and DEM elevation models.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Key Insights</h4>
+                <p>Identified high-growth mid-range residential corridors in North Ahmedabad and mapped forest/seismic risk zones for Himalayan regional planning.</p>
+              </div>
+            </div>
+            <div class="flipbook-cta">
+              <div>
+                <h4 style="font-family: var(--font-heading); font-size: 1.05rem;">GIS Spatial Analytics Publication</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">View the high-resolution interactive digital flipbook.</p>
+              </div>
+              <a href="flipbooks/gis/gis.html" target="_blank" class="btn-primary">Open Interactive Flipbook ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ITEM 09: TURNKEY -->
+        <article class="project-card-detail" data-category="turnkey">
+          <div class="project-header-text">
+            <h3>09. Turnkey Architectural Practice &amp; Spatial Execution</h3>
+            <p>Maruti Showroom, Cyber Towers IT Offices &amp; Residential Villas[cite: 1]</p>
+          </div>
+          <div class="project-expanded-body">
+            <div class="project-grid-2col">
+              <div class="detail-block">
+                <h4>Problem Statement &amp; Method</h4>
+                <p>Managing complete turnkey spatial execution from initial layout blueprints to MEP coordination and site handover[cite: 1].</p>
+              </div>
+              <div class="detail-block">
+                <h4>Realized Site Proofs</h4>
+                <p>Maruti Automobile Showroom (double-height glazing)[cite: 1], Software IT Office at Cyber Towers Hyderabad[cite: 1], and residential villas[cite: 1].</p>
+              </div>
+            </div>
+            <div class="flipbook-cta">
+              <div>
+                <h4 style="font-family: var(--font-heading); font-size: 1.05rem;">Turnkey Projects Publication</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">View the high-resolution interactive digital flipbook.</p>
+              </div>
+              <a href="flipbooks/practicalprojects/practical.html" target="_blank" class="btn-primary">Open Interactive Flipbook ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ITEM 10: NARRATIVE -->
+        <article class="project-card-detail" data-category="narrative">
+          <div class="project-header-text">
+            <h3>10. Narrative Design, Visual Communication &amp; Literature</h3>
+            <p>Children's Books (Pen Name: Kshipra) &amp; Vector Art Studies</p>
+          </div>
+          <div class="project-expanded-body">
+            <div class="project-grid-2col">
+              <div class="detail-block">
+                <h4>Overview &amp; Method</h4>
+                <p>Communicating pediatric health habits and bodily boundary autonomy through somatosensory visual storytelling and vector illustrations.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Published Works</h4>
+                <p><em>Anagha's Shiny Little Teeth</em> (ISBN-13: 979-8264000911) and <em>Pippa is the Boss of Her Body</em> (ISBN-13: 979-8199593748).</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ITEM 11: PHYSICAL MODELS -->
+        <article class="project-card-detail" data-category="models">
+          <div class="project-header-text">
+            <h3>11. Physical Models &amp; Spatial Mockups</h3>
+            <p>Dorm Room Model, Pop-up Library Mockup with Lighting &amp; Working Detail Models</p>
+          </div>
+          <div class="project-expanded-body">
+            <div class="project-grid-2col">
+              <div class="detail-block">
+                <h4>Overview &amp; Method</h4>
+                <p>Scaled physical models used to test interior layouts, closed-state configurations, and lighting strategies before committing to full-scale design decisions.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Models Featured</h4>
+                <ul>
+                  <li>Dorm room model</li>
+                  <li>Library mockup with parallelogram lighting</li>
+                  <li>Working detail models with integrated lighting</li>
+                </ul>
+              </div>
+            </div>
+            <div class="project-video">
+              <video controls preload="metadata" playsinline poster="assets/physical-models-poster.jpg">
+                <source src="assets/physical-models.mp4" type="video/mp4">
+                Your browser does not support embedded video.
+              </video>
+            </div>
+            <p class="project-video-caption">Walkthrough of physical models and mockups (~1 min).</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- TEACHING & PEDAGOGY SECTION -->
+    <section id="teaching" class="container section section-border">
+      <span class="section-tag">Pedagogy &amp; Academic Leadership</span>
+      <h2 class="section-title">Teaching Experience &amp; Courses Taught</h2>
+      <p class="section-desc">Instructional leadership across B.Des, B.Arch, and M.Sc. streams, including Board of Studies (BOS) curriculum design[cite: 1].</p>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.75rem;">
+        <div style="background: var(--bg-surface); border: 1px solid var(--border-color); padding: 1.75rem; border-radius: 16px; border-left: 4px solid var(--accent-terracotta);">
+          <span class="badge-chip highlight" style="margin-bottom: 0.75rem; display: inline-block;">Concurrent Appointments</span>
+          <h3 style="font-family: var(--font-heading); font-size: 1.25rem;">Maharani Cluster Univ &amp; VHD Central Institute</h3>
+          <p style="font-size: 0.88rem; color: var(--accent-terracotta); font-weight: 700; margin-bottom: 0.75rem;">Guest Professor | 2019 – 2020</p>
+          <p style="font-size: 0.9rem; color: var(--text-muted);">Managed over 21 contact hours/week across postgraduate (M.Sc.) and undergraduate design tracks. Taught Advanced Building Materials, Retail Design, Restoration Studio, Furniture Practicals, and Estimation/Costing.</p>
+        </div>
+
+        <div style="background: var(--bg-surface); border: 1px solid var(--border-color); padding: 1.75rem; border-radius: 16px;">
+          <span class="badge-chip" style="margin-bottom: 0.75rem; display: inline-block;">Visiting Faculty</span>
+          <h3 style="font-family: var(--font-heading); font-size: 1.25rem;">JNAFAU - School of Planning &amp; Architecture</h3>
+          <p style="font-size: 0.88rem; color: var(--accent-terracotta); font-weight: 700; margin-bottom: 0.75rem;">Undergraduate Studio | 6 Months</p>
+          <p style="font-size: 0.9rem; color: var(--text-muted);">Delivered studio instruction for Furniture Design covering human factors, joinery micro-detailing, prototype testing, and design jury evaluations.</p>
+        </div>
+
+        <div style="background: var(--bg-surface); border: 1px solid var(--border-color); padding: 1.75rem; border-radius: 16px;">
+          <span class="badge-chip" style="margin-bottom: 0.75rem; display: inline-block;">Assistant Professor</span>
+          <h3 style="font-family: var(--font-heading); font-size: 1.25rem;">Amity University Gwalior</h3>
+          <p style="font-size: 0.88rem; color: var(--accent-terracotta); font-weight: 700; margin-bottom: 0.75rem;">Department of Design | 2018 – 2019</p>
+          <p style="font-size: 0.9rem; color: var(--text-muted);">Taught Sustainable Interiors, Project Management, and Working Drawings. Served on Board of Studies (BOS) curriculum panels and mentored 11 design students.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS & PATENTS SECTION -->
+    <section id="publications" class="container section section-border">
+      <span class="section-tag">Scholarly Output Ledger</span>
+      <h2 class="section-title">Publications, Patents &amp; Academic Metrics</h2>
+      <p class="section-desc">Reorganized by academic category for hiring committees and peer review validation.</p>
+
+      <!-- Academic Profiles Bar -->
+      <div style="display: flex; gap: 1rem; margin-bottom: 2.5rem; flex-wrap: wrap;">
+        <a href="https://scholar.google.com" target="_blank" class="btn-secondary" style="font-size: 0.82rem;">Google Scholar ↗</a>
+        <a href="https://orcid.org" target="_blank" class="btn-secondary" style="font-size: 0.82rem;">ORCID Profile ↗</a>
+        <a href="https://www.scopus.com" target="_blank" class="btn-secondary" style="font-size: 0.82rem;">Scopus ID ↗</a>
+        <a href="https://www.researchgate.net" target="_blank" class="btn-secondary" style="font-size: 0.82rem;">ResearchGate ↗</a>
+      </div>
+
+      <!-- Journal Papers -->
+      <div class="pub-category-block">
+        <h3 class="pub-category-title">Journal Manuscripts &amp; Preprints</h3>
+        <div class="pub-item">
+          <div class="pub-year">2026</div>
+          <div class="pub-text">
+            <h5>Nakshi Transformed: An Analysis of CNC Machine Integration in Ahmedabad's Wood Carving</h5>
+            <p>Submitted to <em>Social Sciences &amp; Humanities Open</em> (Elsevier). Ref: SSHO-D-25-08363. SSRN Open-Access Preprint ID: 6996591.</p>
+          </div>
+          <div class="pub-badge">Under Review</div>
+        </div>
+      </div>
+
+      <!-- Book Chapters -->
+      <div class="pub-category-block">
+        <h3 class="pub-category-title">Book Chapters</h3>
+        <div class="pub-item">
+          <div class="pub-year">2025</div>
+          <div class="pub-text">
+            <h5>Perceptual Differentiation: Diagrammatic Explorations of Contemporary-Vernacular Discourse</h5>
+            <p>In <em>Responsible and Resilient Design for Society</em>, Vol. 4 (pp. 519–535). Springer Nature. eBook ISBN: 978-981-96-5495-6.</p>
+          </div>
+          <div class="pub-badge">Springer</div>
+        </div>
+        <div class="pub-item">
+          <div class="pub-year">2023</div>
+          <div class="pub-text">
+            <h5>Developing Spatial Patterned Products for Buildings</h5>
+            <p>In <em>Material Practices: Positionality, Methodology and Ethics</em> (pp. 18–35). TUM School of Engineering and Design. Repository ID: mediatum/1725721.</p>
+          </div>
+          <div class="pub-badge">TUM Book</div>
+        </div>
+      </div>
+
+      <!-- Patents & Design Registrations -->
+      <div class="pub-category-block">
+        <h3 class="pub-category-title">Granted Patents &amp; Design Registrations</h3>
+        <div class="pub-item">
+          <div class="pub-year">2026</div>
+          <div class="pub-text">
+            <h5>System For Forming Three-Dimensional Geometric Or Free-Form Structures</h5>
+            <p>Indian Utility Patent No. 590898 (App No. 202541081620). Granted June 1, 2026. Tool-free interlocking connection systems (IIT Hyderabad).</p>
+          </div>
+          <div class="pub-badge granted">Granted Patent</div>
+        </div>
+        <div class="pub-item">
+          <div class="pub-year">2026</div>
+          <div class="pub-text">
+            <h5>Modular Triangular Screen Male Interlocking Block</h5>
+            <p>Indian Design Registration No. 460740-001. Issued April 16, 2026 (IIT Hyderabad).</p>
+          </div>
+          <div class="pub-badge granted">Design Issued</div>
+        </div>
+        <div class="pub-item">
+          <div class="pub-year">2026</div>
+          <div class="pub-text">
+            <h5>Educational Somatosensory Tactile Puzzle</h5>
+            <p>Indian Design Registration No. 464517-001. Issued April 16, 2026 (IIT Hyderabad).</p>
+          </div>
+          <div class="pub-badge granted">Design Issued</div>
+        </div>
+        <div class="pub-item">
+          <div class="pub-year">2025</div>
+          <div class="pub-text">
+            <h5>Gear Actuated Flexure Casting System for Continuous Adjustment in Void Ratio</h5>
+            <p>Indian Patent Application No. 202541079948. Dynamic spring-steel walls (IIT Hyderabad).</p>
+          </div>
+          <div class="pub-badge">Patent Pending</div>
+        </div>
+      </div>
+
+      <!-- Conference Papers -->
+      <div class="pub-category-block">
+        <h3 class="pub-category-title">Conference Proceedings &amp; Exhibitions</h3>
+        <div class="pub-item">
+          <div class="pub-year">2019</div>
+          <div class="pub-text">
+            <h5>Qualitative Study on Bathing Disability Experienced by Elderly People of Hyderabad</h5>
+            <p>International Conference on Humanizing Work and Work Environment (HWWE 2019), Hyderabad, India.</p>
+          </div>
+          <div class="pub-badge">HWWE Paper</div>
+        </div>
+        <div class="pub-item">
+          <div class="pub-year">2019</div>
+          <div class="pub-text">
+            <h5>Impact of CNC Machines on Nakashi Craft of Ahmedabad</h5>
+            <p>National Conference for Emerging Trends in Architecture, Ahmedabad, India.</p>
+          </div>
+          <div class="pub-badge">Conference</div>
+        </div>
+        <div class="pub-item">
+          <div class="pub-year">2023</div>
+          <div class="pub-text">
+            <h5>Annual Joint Architecture (AJA) Exhibition</h5>
+            <p>Exhibition Curation at Technical University of Munich, Munich, Germany.</p>
+          </div>
+          <div class="pub-badge">TUM Curation</div>
+        </div>
+      </div>
+
+      <!-- Published Literature -->
+      <div class="pub-category-block">
+        <h3 class="pub-category-title">Published Children's Literature (Pseudonym: Kshipra)</h3>
+        <div class="pub-item">
+          <div class="pub-year">2025</div>
+          <div class="pub-text">
+            <h5>Anagha’s Shiny Little Teeth</h5>
+            <p>Independently published. ISBN-13: 979-8264000911. Pediatric visual hygiene routines.</p>
+          </div>
+          <div class="pub-badge">Published Book</div>
+        </div>
+        <div class="pub-item">
+          <div class="pub-year">2026</div>
+          <div class="pub-text">
+            <h5>Pippa is the Boss of Her Body: A Somatosensory Story</h5>
+            <p>Independently published. ISBN-13: 979-8199593748. Bodily boundaries &amp; safe touch.</p>
+          </div>
+          <div class="pub-badge">Published Book</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 style="font-family: var(--font-heading); font-size: 1.4rem; margin-bottom: 0.5rem;">Gogulapati Sreeprada</h3>
+          <p style="color: #a39e93; font-size: 0.9rem;">PMRF Doctoral Scholar • Greenko School of Sustainability, IIT Hyderabad</p>
+        </div>
+        <div>
+          <h4 style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-terracotta); margin-bottom: 0.75rem; text-transform: uppercase;">Direct Contacts</h4>
+          <p style="margin-bottom:0.3rem;"><a href="mailto:gogulapati.sreeprada@alum.cept.ac.in">gogulapati.sreeprada@alum.cept.ac.in</a></p>
+          <p><a href="mailto:md20resch11001@iith.ac.in">md20resch11001@iith.ac.in</a></p>
+        </div>
+      </div>
+      <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.5rem; display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 0.78rem; color: #a39e93;">
+        <span>© 2026 Gogulapati Sreeprada. All rights reserved.</span>
+        <span>Research Interests Framework</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll Progress Indicator
+    window.onscroll = function() {
+      const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = (winScroll / height) * 100;
+      document.getElementById("progressBar").style.width = scrolled + "%";
+    };
+
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenu').classList.toggle('active');
+    }
+
+    // Category Filtering Function
+    function filterPortfolio(cat) {
+      document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+      
+      const activeBtn = Array.from(document.querySelectorAll('.filter-btn')).find(b => b.getAttribute('onclick')?.includes(`'${cat}'`));
+      if(activeBtn) activeBtn.classList.add('active');
+      
+      const cards = document.querySelectorAll('.project-card-detail');
+      cards.forEach(card => {
+        if(cat === 'all' || card.getAttribute('data-category') === cat) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
